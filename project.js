@@ -12,6 +12,9 @@ function getComputerChoice(){
 
 function getHumanChoice(){
     let humanChoice=prompt("enter rock,paper,scissors");
+    if (humanChoice===null){
+        return null;
+    }
     humanChoice=humanChoice.toLowerCase();
     return humanChoice;
 }
@@ -61,3 +64,4 @@ function playGame() {
         console.log("🤝 The game is a tie!");
     }
 }
+playGame();
